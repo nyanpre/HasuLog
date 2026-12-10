@@ -6,7 +6,8 @@
   <link rel="canonical" href="https://hasulog.app/">
   <title>Redirecting to HasuLog...</title>
   <script>
-    location.replace("https://hasulog.app/" + location.hash);
+    const path = location.hash.startsWith('#/') ? location.hash.slice(1) : '/';
+    location.replace("https://hasulog.app" + path);
   </script>
 </head>
 <body>
